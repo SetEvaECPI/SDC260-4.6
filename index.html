@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Author: Seth Evans
+        Date: 25 August 2026
+        Purpose: Provides the structure for the Willow & Pine Crafts shopping website.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Willow & Pine Crafts</title>
+    <link rel="stylesheet" href="PA_Storage-Central_StarterFile.css">
+    <script src="PA_Storage-Central_StarterFile.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Willow & Pine Crafts</h1>
+            <div class="header-stats" aria-label="Shopping cart summary">
+                <span>Cart Items: <strong id="header-cart-count">0</strong></span>
+                <span>Session Adds: <strong id="session-count">0</strong></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome-section">
+            <h2>Handmade With Care</h2>
+            <p id="welcome-message">Browse our collection of handmade crafts created for your home and everyday life.</p>
+            <p id="last-purchased" class="last-purchased">No previous purchase recorded.</p>
+        </section>
+
+        <section aria-labelledby="products-heading">
+            <h2 id="products-heading" class="section-title">Handmade Products</h2>
+            <div id="product-grid" class="product-grid"></div>
+        </section>
+    </main>
+
+    <aside class="cart-panel" aria-labelledby="cart-heading">
+        <h2 id="cart-heading">Shopping Cart</h2>
+        <p class="cart-summary">Total Products: <strong id="cart-count">0</strong></p>
+        <div id="cart-items" class="cart-items">
+            <p>Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <h3 id="cart-total">Total: $0.00</h3>
+            <button id="clear-cart-btn" type="button">Clear Cart</button>
+            <button id="checkout-btn" type="button">Checkout</button>
+        </div>
+    </aside>
+
+    <div id="success-message" class="success-message" role="status" aria-live="polite"></div>
+    <div id="mouse-tooltip" class="mouse-tooltip" role="tooltip">Out of Stock</div>
+
+    <footer>
+        <p>Willow & Pine Crafts &copy; 2026</p>
+        <p>UI/UX Designer: SETEVA7933</p>
+    </footer>
+</body>
+</html>
